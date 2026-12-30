@@ -344,11 +344,12 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
 .prize-list p { margin-top: 6px; font-size: 15px; }
 .prize-note {
   margin-top: 16px;
-  color: var(--muted);
+  color: #6b6b6b;
   font-size: 15px;
   text-align: justify;
   text-wrap: pretty;
 }
+.prize-note strong { color: inherit; }
 .voucher {
   background: var(--tint);
   border: 1px solid #9acbf4;
