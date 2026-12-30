@@ -77,3 +77,6 @@
     - OJAMA OPTIONS
         - 谁把我棒子拿走了：使用任意一副店内提供的架子鼓棒游玩 使用该选项游玩的每首乐曲得分+1
     - EXTRA CHALLENGE：「ドンカマ2000」 松8 CLEAR
+
+- 特殊EXTRA CHALLENGE
+    - 霸者：游玩所有游戏的常规课题
