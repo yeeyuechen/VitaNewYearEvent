@@ -10,8 +10,8 @@
 
 2. Sound Voltex（曲绘目录对应sdvx）
     - 常规选曲
-        1. graduation （ADV 13）  得1分
-        2. Legendary Road （EXH 16）  得2分
+        1. WHITEOUT （NOV 07）  得1分
+        2. EGOISM -Rebuild- （ADV 10）  得2分
         3. Angelic Jelly （GRV 18.3）  得3分
     - 完成条件：COMPLETE即可
     - OJAMA OPTIONS
@@ -55,7 +55,7 @@
         3. ワンダーシャッフェンの法則 （MAS 14）  得3分 *本曲曲绘文件名为`Wunder_schaffen_no_housoku.png`*
     - 完成条件：97% rank S以上
     - OJAMA OPTIONS
-        - 谁动我设置了：设置中开启全反且星星延迟+1.0游玩 使用该选项游玩的每首乐曲得分+1
+        - 谁动我设置了：设置中开启全反、TAP速度调整为3.25且星星延迟+1.0游玩，使用该选项游玩的每首乐曲得分+1
     - EXTRA CHALLENGE：「1000年生きてる」 MAS13 仅用右手处理所有星星（星星头不计）达成100% rankSSS以上
 
 7. CHUNITHM（曲绘目录对应chuni）
@@ -63,20 +63,20 @@
         1. その群青が愛しかったようだった （ADV 6）  得1分 *本曲曲绘文件名为`Sono_gunjou_ga_itoshikatta_you_datta.png`*
         2. Sentimental Snow （MAS 11）  得2分
         3. スピカの天秤 （MAS 14+）  得3分 *本曲曲绘文件名为`Spica_no_tenbin.png`*
-    - 完成条件：980000分以上
+    - 完成条件：990000分以上
     - OJAMA OPTIONS
         - 哪来的一堵墙？！：挡板调整为13游玩 使用该选项游玩的每首乐曲得分+1
-    - EXTRA CHALLENGE：「ASH」 MAS14 仅用四根手指游玩达成1000000分以上
+    - EXTRA CHALLENGE：「ASH」 MAS14 固定使用四根手指游玩达成1000000分以上
 
 8. 太鼓达人（本游戏不设置曲绘）
     - 常规选曲
         1. アスノヨゾラ哨戒班 （梅4） 得1分
         2. 風雲! バチお先生 （松6） 得2分
-        3. 桜花爛漫 （松7） 得3分
+        3. 桜花爛漫 （鬼8） 得3分
     - 完成条件：CLEAR
     - OJAMA OPTIONS
         - 谁把我棒子拿走了：使用任意一副店内提供的架子鼓棒游玩 使用该选项游玩的每首乐曲得分+1
     - EXTRA CHALLENGE：「ドンカマ2000」 松8 CLEAR
 
 - 特殊EXTRA CHALLENGE
-    - 霸者：游玩所有游戏的常规课题
+    - 霸者：游玩所有游戏的常规课题，无成绩要求
